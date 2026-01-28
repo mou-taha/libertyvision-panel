@@ -20,9 +20,9 @@ class ExtreamController extends BaseController {
             return redirect()->to(base_url('ns-admin/login'));
         }
         
-        if(CIAuth::adminType() == 2){
-           return redirect()->to(base_url('ns-admin'));
-        }
+        //if(CIAuth::adminType() == 2){
+           //return redirect()->to(base_url('ns-admin'));
+        //}
         
         $data = [
             'pageTitle' => 'Manage DNS Extream codes',
@@ -46,9 +46,9 @@ class ExtreamController extends BaseController {
             return redirect()->to(base_url('ns-admin/login'));
         }
         
-        if(CIAuth::adminType() == 2){
-           return redirect()->to(base_url('ns-admin'));
-        }
+        //if(CIAuth::adminType() == 2){
+           //return redirect()->to(base_url('ns-admin'));
+       // }
         
         $data = [
             'pageTitle' => 'Create DNS',
@@ -64,9 +64,9 @@ class ExtreamController extends BaseController {
             return redirect()->to(base_url('ns-admin/login'));
         }
         
-        if(CIAuth::adminType() == 2){
-           return redirect()->to(base_url('ns-admin'));
-        }
+        //if(CIAuth::adminType() == 2){
+           //return redirect()->to(base_url('ns-admin'));
+       // }
         
         $dataDetails = $this->details->find($id);
         
@@ -86,9 +86,9 @@ class ExtreamController extends BaseController {
             return redirect()->to(base_url('ns-admin/login'));
         }
         
-        if(CIAuth::adminType() == 2){
-           return redirect()->to(base_url('ns-admin'));
-        }
+       // if(CIAuth::adminType() == 2){
+       //    return redirect()->to(base_url('ns-admin'));
+       // }
         
         $editID = $this->request->getPost('dns_id');
         
@@ -151,9 +151,9 @@ class ExtreamController extends BaseController {
             return $this->response->setJSON(['status' => 0, 'message' => 'Unauthorized']);
         }
         
-        if(CIAuth::adminType() == 2){
-           return $this->response->setJSON(['status' => 0, 'message' => 'Unauthorized']);
-        }
+        //if(CIAuth::adminType() == 2){
+        //   return $this->response->setJSON(['status' => 0, 'message' => 'Unauthorized']);
+       // }
         
         // Validate ID
         if (is_null($id) || !is_numeric($id)) {
@@ -188,10 +188,10 @@ class ExtreamController extends BaseController {
                 ->setJSON(['status' => 0, 'msg' => 'Unauthorized']);
         }
         
-        if(CIAuth::adminType() == 2){
-            return $this->response->setStatusCode(401)
-                ->setJSON(['status' => 0, 'msg' => 'Unauthorized']);
-        }
+       // if(CIAuth::adminType() == 2){
+            //return $this->response->setStatusCode(401)
+            //    ->setJSON(['status' => 0, 'msg' => 'Unauthorized']);
+     //   }
         
         // Validate ID
         if (is_null($id) || !is_numeric($id)) {

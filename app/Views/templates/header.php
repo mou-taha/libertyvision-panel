@@ -110,13 +110,7 @@
                         <span class="nsofts-sidebar-nav__text">Custom Ads</span>
                     </a>
                 </li>
-                
-                <li class="nsofts-sidebar-nav__item">
-                    <a href="<?= base_url('ns-admin/manage-extream') ?>" class="nsofts-sidebar-nav__link <?php if ($currentFile == "extream_codes") { ?>active<?php } ?>">
-                        <i class="ri-xing-line nsofts-sidebar-nav__icon"></i>
-                        <span class="nsofts-sidebar-nav__text">Extream codes</span>
-                    </a>
-                </li>
+
                 
                 <li class="nsofts-sidebar-nav__item">
                     <a href="<?= base_url('ns-admin/manage-stream') ?>" class="nsofts-sidebar-nav__link <?php if ($currentFile == "stream") { ?>active<?php } ?>">
@@ -147,6 +141,8 @@
                     <span class="nsofts-sidebar-nav__text">Activation Code to Login</span>
                 </a>
             </li>
+
+            
             
             <?php if($adminType !== null && $adminType == 1 or $adminType == 3){?>
             
